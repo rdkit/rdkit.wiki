@@ -9,4 +9,7 @@ A list of systems where we know that RDKit builds and tests have passed. This wi
 ## Mac
 
 ## Windows
+| version | compiler version | python version | boost version | who | date |
+|--------|------------------|----------------|---------------|-----|------|
+| Windows 10 | Visual Studio 2015 |  3.6.5 (anaconda) | 1.65.1 (anaconda) | @greglandrum | 26.20.2018 |
 
