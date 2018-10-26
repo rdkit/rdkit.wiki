@@ -1,4 +1,4 @@
-A list of systems where we know that RDKit builds and tests have passed.
+A list of systems where we know that RDKit builds and tests have passed. This will inevitably be out-of-date, but should still be better than nothing.
 
 # Version: 2018.09
 ## Linux
