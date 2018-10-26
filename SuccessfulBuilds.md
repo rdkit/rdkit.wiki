@@ -1,6 +1,6 @@
 A list of systems where we know that RDKit builds and tests have passed.
 
-# 2018.09
+# Version: 2018.09
 ## Linux
 | distro | compiler version | python version | boost version | who | date |
 |--------|------------------|----------------|---------------|-----|------|
