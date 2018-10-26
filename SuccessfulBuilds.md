@@ -4,7 +4,7 @@ A list of systems where we know that RDKit builds and tests have passed. This wi
 ## Linux
 | distro | compiler version | python version | boost version | who | date |
 |--------|------------------|----------------|---------------|-----|------|
-| Ubuntu 18.04 | g++ 7.3.0 |  3.7.1 (anaconda) | 1.68.0 | @greglandrum | 26.20.2018 |
+| Ubuntu 18.04 | g++ 7.3.0 |  3.7.1 (anaconda) | 1.68.0 (self-built) | @greglandrum | 26.20.2018 |
 
 ## Mac
 
