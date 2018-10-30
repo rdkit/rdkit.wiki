@@ -1,15 +1,15 @@
 We are really happy to have new contributors join the community and help make the RDKit better. Here are some ideas for ways that you can contribute. This is very much a work in progress.
 
 # Are you an RDKit user?
-
-Really helpful stuff you can do that don't involve serious coding:
+Really helpful things you can do that don't involve serious coding:
 * Being an active part of the community and asking/answering questions on the RDKit mailing list and/or Github
 * Submitting high-quality bug reports
-* Sharing how you are using the RDKit
-* Sharing small examples showing how you did something interesting/useful with the RDKit
+* Sharing how you are using the RDKit on the mailing list
+* Sharing small examples that show how you did something interesting/useful with the RDKit. These can go to the mailing list and are often useful contributions to the [RDKit Cookbook](https://github.com/rdkit/rdkit/blob/master/Docs/Book/Cookbook.md)
+* Improving the documentation. This can mean fixing pieces that you find to be unclear or wrong, adding new sections, write a new tutorial, etc.
 
 # Are you a Python or C++ developer?
-Submitting new features and or bug fixes is always nice.
+Submitting new features and or bug fixes is certainly nice.
 Want ideas on how to get started? We try to remember to tag issues that are relatively small and self-contained as [small change](https://github.com/rdkit/rdkit/issues?q=is%3Aopen+is%3Aissue+label%3A%22small+change%22); take a look at that list and see if there's anything that looks interesting. If you have questions, ask by adding a comment to the issue.
 
 New or improved documentation is always a good thing and is often a good "I have a few minutes" activity.
