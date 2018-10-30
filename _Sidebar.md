@@ -1,0 +1,1 @@
+![RDKit logo](https://github.com/rdkit/rdkit/blob/master/Docs/Images/logo.png)
