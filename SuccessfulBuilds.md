@@ -4,12 +4,12 @@ A list of systems where we know that RDKit builds and tests have passed. This wi
 ## Linux
 | distro | compiler version | python version | boost version | who | date |
 |--------|------------------|----------------|---------------|-----|------|
-| Ubuntu 18.04 | g++ 7.3.0 |  3.7.1 (anaconda) | 1.68.0 (self-built) | @greglandrum | 26.20.2018 |
+| Ubuntu 18.04 | g++ 7.3.0 |  3.7.1 (anaconda) | 1.68.0 (self-built) | @greglandrum | 26.10.2018 |
 
 ## Mac
 
 ## Windows
 | version | compiler version | python version | boost version | who | date |
 |--------|------------------|----------------|---------------|-----|------|
-| Windows 10 | Visual Studio 2015 |  3.6.5 (anaconda) | 1.65.1 (anaconda) | @greglandrum | 26.20.2018 |
+| Windows 10 | Visual Studio 2015 |  3.6.5 (anaconda) | 1.65.1 (anaconda) | @greglandrum | 26.10.2018 |
 
