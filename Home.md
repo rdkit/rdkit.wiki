@@ -9,7 +9,7 @@ This is a single based point to predict anything based on certain input data .
 
 Below we discuss all the parameters and how it can be used . In this wiki , you will find videos and links for this .
 
-MANY DRUG PARAMETERS  like membrane permeability , Toxicology , Solubility and n number of parameters can be predicted using deep chem .
+MANY DRUG PARAMETERS  like membrane permeability , Toxicology , Solubility and n number of parameters can be predicted using RDKit .
 
  A researcher can create several chemical and pharmacological parameters using RDKit .
 
