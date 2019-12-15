@@ -50,14 +50,17 @@ The concept is Artificial intelligence as used by RDKit .
 
 # How to use RDKit ?
 ***
-RDKit uses a neural network program called as Chainer .
-Chainer is developed in Python .
+RDKit is a (Chemical/biological/bio-informatics/pharmacological/drug discovery/drug development) software that runs on Artificial Intelligence/ Neural Network Program .
+
+The RDKit has been developed using a neural network program called as Chainer .
+
+The Chainer has been developed in a common programming language called as Python .
 
 So , to use RDKit , you need to learn the following things ! 
 
  First we suggest , you Learn Python .
  Second we suggest , you learn Chainer .
- Third , we suggest you learn RDKit .
+ Third , we suggest you learn RDKit and then start using it.
 ***
 
 
