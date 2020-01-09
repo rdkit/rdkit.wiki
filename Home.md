@@ -31,9 +31,7 @@ In this wiki , you get an easy understanding on how to use RDKit in drug discove
 
 The concept is Artificial intelligence as used by RDKit .
 
-
-[Click here to calculate molecular solubility](https://deepchem.io/docs/notebooks/solubility.html)
-
+Click here to calculate molecular solubility
 
 -- Basic Knowledge Required : Python
 
