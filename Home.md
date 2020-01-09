@@ -47,50 +47,16 @@ The concept is Artificial intelligence as used by RDKit .
 
 --You can develop similar codes to check other properties or can use the same code , with different dataset to predict the properties like molecular solubility .....
 
-
-# How to use RDKit ?
+# What is python
 ***
-RDKit uses a neural network program called as Chainer .
-Chainer is developed in Python .
-
-So , to use RDKit , you need to learn the following things ! 
-
- First we suggest , you Learn Python .
- Second we suggest , you learn Chainer .
- Third , we suggest you learn RDKit .
-***
-
-
-
-
-# What is python (Learn Python in 3 hours !)
-***
-
 
 Python is a science , newly evolved , that is extensively used in science fields , in various forms . Click below to see the youtube video on python .
 
 https://www.youtube.com/watch?v=kLZuut1fYzQ
 
+# Learn Python in 3 hours !
+***
+
 Want to learn python in less than 3 hours and get started , click on the youtube link below !
 
 https://www.youtube.com/watch?v=rfscVS0vtbw
-
-
-
-# What is Chainer (Learn Chainer in 1 hour !)
-***
-
-Chainer is a neural network program that can be read here .
-
-https://docs.chainer.org/en/stable/glance.html#
-
-https://docs.chainer.org/en/stable/glance.html#code-breakdown
-
-
-# What is RDKit ( Learn RDKit in 1 hour !)
-***
-
-http://www.rdkit.org/
-
-
-
