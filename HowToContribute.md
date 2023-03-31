@@ -10,7 +10,7 @@ Really helpful things you can do that don't involve serious coding:
 
 # Are you a Python or C++ developer?
 Submitting new features and or bug fixes is certainly nice.
-Want ideas on how to get started? We try to remember to tag issues that are relatively small and self-contained as [small change](https://github.com/rdkit/rdkit/issues?q=is%3Aopen+is%3Aissue+label%3A%22small+change%22); take a look at that list and see if there's anything that looks interesting. If you have questions, ask by adding a comment to the issue.
+Want ideas on how to get started? We try to remember to tag issues that are relatively small and self-contained as [good for beginners](https://github.com/rdkit/rdkit/labels/good%20for%20beginners); take a look at that list and see if there's anything that looks interesting. If you have questions, ask by adding a comment to the issue.
 
 New or improved documentation is always a good thing and is often a good "I have a few minutes" activity.
 
