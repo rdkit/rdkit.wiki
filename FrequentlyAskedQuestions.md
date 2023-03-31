@@ -1,6 +1,6 @@
 # Frequently Asked Questions, with answers
 
-If you would like to contribute a question (and/or answer) to this list, or if you have suggestions about improvements to an existing ansewr, please use the [FAQ Discussion topic](https://github.com/rdkit/rdkit/discussions/categories/faq). We will migrate questions and answers from there to this list.
+If you would like to contribute a question (and/or answer) to this list, or if you have suggestions about improvements to an existing answer, please use the [FAQ Discussion topic](https://github.com/rdkit/rdkit/discussions/categories/faq). We will migrate questions and answers from there to this list.
 
 ## Reading molecules
 
