@@ -15,7 +15,12 @@ See [this RDKit blog post](XXX) for more information about how this information 
 | 31.10.2025 | remove Hs | 2025.09.1 | stoat | `1.52 s ± 5.47 ms` | `[Chem.RemoveHs(m) for m in ms]` | includes sanitization |
 | 31.10.2025 | generate DG conformers | 2025.09.1 | stoat | `44.1 s ± 170 ms` | `[rdDistGeom.EmbedMolecule(m,ps) for m in mhs]` | only 1000 molecules |
 | 31.10.2025 | generate ETKDGv3 conformers | 2025.09.1 | stoat | `1min 5s ± 245 ms` | `[rdDistGeom.EmbedMolecule(m,ps) for m in mhs]` | only 1000 molecules |
-| 31.10.2025 |  | 2025.09.1 | stoat | `` | `` ||
+| 31.10.2025 | generate MFP3 fingerprints | 2025.09.1 | stoat | `497 ms ± 3.53 ms` | `fpg = rdFingerprintGenerator.GetMorganGenerator(radius=3);fpg.GetFingerprints(ms)` ||
+| 31.10.2025 | generate MFP2 fingerprints | 2025.09.1 | stoat | `379 ms ± 4.65 ms` | `fpg = rdFingerprintGenerator.GetMorganGenerator(radius=2);fpg.GetFingerprints(ms)` ||
+| 31.10.2025 | generate RDKit fingerprints | 2025.09.1 | stoat | `13.1 s ± 71.8 ms` | `fpg = rdFingerprintGenerator.GetRDKitFPGenerator();fpg.GetFingerprints(ms)` ||
+| 31.10.2025 | generate RDKit5 fingerprints | 2025.09.1 | stoat | `4.48 s ± 27.7 ms` | `fpg = rdFingerprintGenerator.GetRDKitFPGenerator(maxPath=5);fpg.GetFingerprints(ms)` ||
+| 31.10.2025 | generate AtomPair fingerprints | 2025.09.1 | stoat | `1.65 s ± 8.14 ms` | `fpg = rdFingerprintGenerator.GetAtomPairGenerator();fpg.GetFingerprints(ms)` ||
+| 31.10.2025 | generate Topological Torsion fingerprints | 2025.09.1 | stoat | `1.36 s ± 4.22 ms` | `fpg = rdFingerprintGenerator.GetTopologicalTorsionGenerator();fpg.GetFingerprints(ms)` ||
 | 31.10.2025 |  | 2025.09.1 | stoat | `` | `` ||
 | 31.10.2025 |  | 2025.09.1 | stoat | `` | `` ||
 | 31.10.2025 |  | 2025.09.1 | stoat | `` | `` ||
