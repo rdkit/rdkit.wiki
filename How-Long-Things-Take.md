@@ -14,7 +14,7 @@ See [this RDKit blog post](XXX) for more information about how this information 
 | 31.10.2025 | add Hs | 2025.09.1 | stoat | `456 ms ± 2.34 ms` | `[Chem.AddHs(m) for m in ms]` | includes sanitization |
 | 31.10.2025 | remove Hs | 2025.09.1 | stoat | `1.52 s ± 5.47 ms` | `[Chem.RemoveHs(m) for m in ms]` | includes sanitization |
 | 31.10.2025 | generate DG conformers | 2025.09.1 | stoat | `44.1 s ± 170 ms` | `[rdDistGeom.EmbedMolecule(m,ps) for m in mhs]` | only 1000 molecules |
-| 31.10.2025 | generate ETKDGv3 conformers | 2025.09.1 | stoat | `` | `[rdDistGeom.EmbedMolecule(m,ps) for m in mhs]` | only 1000 molecules |
+| 31.10.2025 | generate ETKDGv3 conformers | 2025.09.1 | stoat | `1min 5s ± 245 ms` | `[rdDistGeom.EmbedMolecule(m,ps) for m in mhs]` | only 1000 molecules |
 | 31.10.2025 |  | 2025.09.1 | stoat | `` | `` ||
 | 31.10.2025 |  | 2025.09.1 | stoat | `` | `` ||
 | 31.10.2025 |  | 2025.09.1 | stoat | `` | `` ||
