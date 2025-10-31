@@ -1,3 +1,7 @@
+*Update 31.10.2015*
+There is more up-to-date version of this in the [RDKit documentation](https://github.com/rdkit/rdkit/blob/master/Docs/Book/GettingStartedWithContributing.md)
+
+
 We are really happy to have new contributors join the community and help make the RDKit better. Here are some ideas for ways that you can contribute. This is very much a work in progress.
 
 # Are you an RDKit user?
